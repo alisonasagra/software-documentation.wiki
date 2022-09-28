@@ -7,4 +7,4 @@ Here is my documentation.
 
 ![Alison Asagra Stoos photo](https://github.com/alisonasagra/software-documentation/blob/main/IMG_8108%202.jpg)
 
-[alisonasagrastoos@gmail.com](mailtoalisonasagrastoos@gmail.com)
+[alisonasagrastoos@gmail.com](mailto:alisonasagrastoos@gmail.com)
